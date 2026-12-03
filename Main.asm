@@ -11,11 +11,8 @@ INCLUDE COAOutput.inc
     checkValue DWORD ?
     ; TODO: declare assigned inputs, constants and result variables.
 
-    ; Eight WORD entries: each table element occupies 2 bytes.
     lookupTable WORD 10,20,30,40,100,200,300,65535
-    ; Six zero-based BYTE indices into lookupTable.
     encodedIndices BYTE 7,0,3,7,1,2
-
     decodedValues WORD 6 DUP(?)
     byteOffsets DWORD 6 DUP(?)
     totalValue DWORD ?
